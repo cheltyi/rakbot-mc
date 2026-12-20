@@ -1,0 +1,9 @@
+{
+  "pvp_attack_hp": 1,
+  "pvp_eat_hp": 8,
+  "pvp_eat_safe": 3,
+  "pvp_engage_r": 9,
+  "pvp_flee_hp": 4,
+  "pvp_reach": 3.4,
+  "pvp_retreat_dist": 20
+}

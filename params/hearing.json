@@ -1,0 +1,11 @@
+{
+  "hear_match_k": 2,
+  "hear_match_add": 4,
+  "hear_merge_secs": 15,
+  "hear_blend": 0.35,
+  "hear_decay": 0.85,
+  "hear_tri_window": 4,
+  "hear_tri_max": 48,
+  "hear_own_ambient": 6,
+  "hear_own": 3
+}

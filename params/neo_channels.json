@@ -1,0 +1,574 @@
+{
+  "bettercombat:ack": {
+    "version": "1",
+    "flow": 0
+  },
+  "bettercombat:attack_animation": {
+    "version": "1",
+    "flow": null
+  },
+  "bettercombat:attack_sound": {
+    "version": "1",
+    "flow": 1
+  },
+  "bettercombat:block_hit": {
+    "version": "1",
+    "flow": 0
+  },
+  "bettercombat:c2s_request_attack": {
+    "version": "1",
+    "flow": 0
+  },
+  "bettercombat:config_sync": {
+    "version": "1",
+    "flow": 1
+  },
+  "bettercombat:weapon_registry": {
+    "version": "1",
+    "flow": 1
+  },
+  "bloodmoon:bloodmoon_sync": {
+    "version": "bloodmoon",
+    "flow": 1
+  },
+  "cts:breakbarricadepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:breakharvesttreepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:breakmetalorepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:breakventilationgrillepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:convertcontainerpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:deletesavedchestpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:exportlootbookpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:loadlootbookpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:lootbooknamepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:lootbookpagepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:loottablelistpacket": {
+    "version": "27",
+    "flow": 1
+  },
+  "cts:opencanstashpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:placeghostitempacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:platepreviewpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:refillcontainerpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:renamesavedchestpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:requestchestlibrarypacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:requestloottablespacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:savechesttolibrarypacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:searchanimpacket": {
+    "version": "27",
+    "flow": null
+  },
+  "cts:syncchestlibrarypacket": {
+    "version": "27",
+    "flow": 1
+  },
+  "cts:synclootbookpacket": {
+    "version": "27",
+    "flow": 1
+  },
+  "cts:takesavedchestpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:updatebarricadepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:updatecanstashpacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:updateentityplatepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:updateharvesttreepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:updateitementrypacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:updatelootbookentrypacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:updatelootplatepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:updatemetalorepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "cts:updateventilationgrillepacket": {
+    "version": "27",
+    "flow": 0
+  },
+  "curios:break": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:client_page": {
+    "version": "1.0",
+    "flow": 0
+  },
+  "curios:destroy": {
+    "version": "1.0",
+    "flow": 0
+  },
+  "curios:grabbed_item": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:open_curios": {
+    "version": "1.0",
+    "flow": 0
+  },
+  "curios:open_vanilla": {
+    "version": "1.0",
+    "flow": 0
+  },
+  "curios:quick_move": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:server_page": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:set_icons": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:sync_active": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:sync_curios": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:sync_data": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:sync_modifiers": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:sync_render": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:sync_stack": {
+    "version": "1.0",
+    "flow": 1
+  },
+  "curios:toggle_cosmetics": {
+    "version": "1.0",
+    "flow": 0
+  },
+  "curios:toggle_render": {
+    "version": "1.0",
+    "flow": 0
+  },
+  "farmersdelight:flip_skillet": {
+    "version": "1",
+    "flow": 0
+  },
+  "farmersdelight:rich_soil_boost_particles": {
+    "version": "1",
+    "flow": 1
+  },
+  "framework:configuration/ack": {
+    "version": "1",
+    "flow": 0
+  },
+  "framework:configuration/config_data": {
+    "version": "1",
+    "flow": 1
+  },
+  "framework:configuration/synced_entity_data": {
+    "version": "1",
+    "flow": 1
+  },
+  "framework:play/sync_config_data": {
+    "version": "1",
+    "flow": 1
+  },
+  "framework:play/update_entity_data": {
+    "version": "1",
+    "flow": 1
+  },
+  "musicboxradio:add_station": {
+    "version": "1",
+    "flow": 0
+  },
+  "musicboxradio:paired_box": {
+    "version": "1",
+    "flow": 1
+  },
+  "pudgelife:player_variables_sync": {
+    "version": "pudgelife",
+    "flow": null
+  },
+  "pudgelife:saved_data_sync": {
+    "version": "pudgelife",
+    "flow": null
+  },
+  "roulettecasino:bet_rules": {
+    "version": "1",
+    "flow": 1
+  },
+  "roulettecasino:bet_rules_edit": {
+    "version": "1",
+    "flow": 0
+  },
+  "roulettecasino:derby_lobby": {
+    "version": "1",
+    "flow": 1
+  },
+  "roulettecasino:settings": {
+    "version": "1",
+    "flow": 1
+  },
+  "roulettecasino:settings_edit": {
+    "version": "1",
+    "flow": 0
+  },
+  "simplebedrockmodel:swap_item": {
+    "version": "0.1.0",
+    "flow": 1
+  },
+  "skin_changer:player_skin_request_message": {
+    "version": "skin_changer",
+    "flow": 0
+  },
+  "skin_changer:player_skin_update_message": {
+    "version": "skin_changer",
+    "flow": 1
+  },
+  "spectrefactions:faction_action": {
+    "version": "1",
+    "flow": 0
+  },
+  "spectrefactions:factions_snapshot": {
+    "version": "1",
+    "flow": 1
+  },
+  "spectrefactions:open_screen": {
+    "version": "1",
+    "flow": 1
+  },
+  "spectrelib:spawn_data": {
+    "version": "1",
+    "flow": 1
+  },
+  "tacz:acknowledge": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_craft": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_laser_color": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_message_ammo_storage_click": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_message_ammo_storage_interact": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_message_install_virtual_attachment": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_message_player_unload_gun": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_message_set_attachment_variant": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_message_set_slot_adapter": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_aim": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_bolt_gun": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_cancel_reload": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_crawl": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_draw_gun": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_fire_select": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_melee": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_reload": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_shoot": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_player_zoom": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_refit_gun": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_sync_base_timestamp": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:client_unload_attachment": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 0
+  },
+  "tacz:server_craft": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_gun_draw": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_gun_fire": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_gun_fire_select": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_gun_hurt": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_gun_kill": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_gun_melee": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_gun_reload": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_gun_shoot": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_level_up": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_message_ammo_storage_contents": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_message_bullet_hit_block": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_message_gun_finish_reload": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_message_gun_fire_post": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_message_gun_unload": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_refresh_refit_screen": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_sound": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_swap_item": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_sync_base_timestamp": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_sync_gun_pack": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_synced_entity_data_mapping": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "tacz:server_update_entity_data": {
+    "version": "1.2.0-port-trial.2",
+    "flow": 1
+  },
+  "zerocontact:append_suppression": {
+    "version": "1",
+    "flow": 1
+  },
+  "zerocontact:buy_gears": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:client_ammo_reload": {
+    "version": "1",
+    "flow": 1
+  },
+  "zerocontact:equip_plate": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:flip_visor": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:module_action": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:module_data": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:mount": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:open_ammo_selector": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:open_modular_menu": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:select_ammo": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:select_equipment_mount": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:sync_equipment_candidates": {
+    "version": "1",
+    "flow": 1
+  },
+  "zerocontact:sync_modules": {
+    "version": "1",
+    "flow": 1
+  },
+  "zerocontact:sync_stamina": {
+    "version": "1",
+    "flow": 1
+  },
+  "zerocontact:toggle_backpack": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:toggle_visor_result": {
+    "version": "1",
+    "flow": 1
+  },
+  "zerocontact:un_mount": {
+    "version": "1",
+    "flow": 0
+  },
+  "zerocontact:update_nav_board": {
+    "version": "1",
+    "flow": 1
+  }
+}

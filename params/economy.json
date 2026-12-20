@@ -1,0 +1,12 @@
+{
+  "job_scale": 1,
+  "job_giveup": 90,
+  "job_cooldown": 120,
+  "logs_area": 48,
+  "ore_area": 80,
+  "claim_extra": 2,
+  "explore_r": 48,
+  "collect_timeout": 30,
+  "stone_spare": 8,
+  "logs_target": 8
+}

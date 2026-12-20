@@ -1,0 +1,11 @@
+{
+  "forage_near": 64,
+  "forage_far": 160,
+  "prey_r": 64,
+  "food_target": 24,
+  "food_first": 8,
+  "food_first_hunger": 14,
+  "food_job_min": 12,
+  "eat_hunger": 14,
+  "eat_hp": 14
+}

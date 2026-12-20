@@ -1,0 +1,10 @@
+/target
+.env
+/state/
+/state_live/
+/testserver/
+/neoserver/
+/arenas/*
+!/arenas/champion.json
+*.log
+__pycache__/

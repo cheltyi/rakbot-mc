@@ -1,0 +1,9 @@
+{
+  "melee_engage": 7,
+  "ranged_engage": 14,
+  "creeper_flee": 5,
+  "flee_hp": 7,
+  "flee_dist": 24,
+  "night_radius": 0,
+  "golden_hp": 8
+}
